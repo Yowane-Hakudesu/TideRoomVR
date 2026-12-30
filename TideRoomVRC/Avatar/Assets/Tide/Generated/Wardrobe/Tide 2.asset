@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: Tide 2
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: "\u5BB3\u7F9E"
+    icon: {fileID: 2800000, guid: c4692e129742b4c49b0b102f0234c4fb, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 9
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u5F97\u610F"
+    icon: {fileID: 2800000, guid: 11256b965fd01414588dfd0fe52ce1ec, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 10
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u7591\u60D1"
+    icon: {fileID: 2800000, guid: 2b5ee4c1fe1fbaf449d94bb9b9640acc, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 11
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u56F0\u5026"
+    icon: {fileID: 2800000, guid: e257e491986cb134f884af83eeb3116f, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 12
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u7761\u7740"
+    icon: {fileID: 2800000, guid: d002b4db2a3ee99498f4681ea027b2c8, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 13
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u5410\u820C"
+    icon: {fileID: 2800000, guid: 7d5e60b39ff1bf54a8cd99c3e665d3ce, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 14
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u597D\u5947"
+    icon: {fileID: 2800000, guid: 510c38d6a1ed6af4d850b54f1cd521d1, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 15
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u5413\u4E00\u8DF3"
+    icon: {fileID: 2800000, guid: 55f0ec52d26e25f4aaa47e7b85cc0165, type: 2}
+    type: 102
+    parameter:
+      name: MioMood
+    value: 16
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

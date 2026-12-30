@@ -1,0 +1,14 @@
+# Preserve the original bytes on all platforms, including on a Windows checkout.
+* -text
+*.asset binary
+*.anim binary
+*.blend binary
+*.glb binary
+*.bank binary
+*.wav binary
+*.ttf binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.ico binary
+

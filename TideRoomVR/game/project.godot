@@ -1,0 +1,55 @@
+;; 潮声小筑 / Tide Room
+config_version=5
+
+[application]
+config/name="潮声小筑"
+config/version="1.4.0"
+config/icon="res://art/tide.svg"
+config/name_localized={
+"en": "Tide Room",
+"zh": "潮声小筑"
+}
+config/use_custom_user_dir=true
+config/custom_user_dir_name="TideRoomVR"
+config/features=PackedStringArray("4.8", "Mobile")
+run/main_scene="res://main.tscn"
+boot_splash/bg_color=Color(0.035, 0.079, 0.142, 1)
+boot_splash/show_image=false
+boot_splash/use_filter=true
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1350
+window/size/window_height_override=844
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/dpi/allow_hidpi=true
+
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+rendering_device/driver.windows="vulkan"
+textures/vram_compression/import_etc2_astc=true
+textures/vram_compression/import_s3tc_bptc=true
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/msaa_3d.mobile=1
+textures/default_filters/anisotropic_filtering_level=2
+environment/defaults/default_clear_color=Color(0.62,0.83,0.94,1)
+
+[xr]
+openxr/default_action_map="res://xr/controls.tres"
+openxr/enabled=false
+openxr/enabled.android=true
+; PICO Neo 3 5.13.7. This app does not use eye tracking or subsampled swapchains.
+openxr/foveation_eye_tracked.android=false
+openxr/foveation_with_subsampled_images.android=false
+shaders/enabled=true
+
+[physics]
+common/physics_ticks_per_second=72
+3d/default_gravity=9.8
+
+[audio]
+driver/enable_input=false
+

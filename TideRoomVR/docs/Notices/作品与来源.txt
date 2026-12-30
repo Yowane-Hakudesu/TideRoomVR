@@ -1,0 +1,11 @@
+潮声小筑 1.4.0   /   Tide Room VR
+本地个人体验版本。请保留以下署名及随附的依赖许可。
+
+鲸汐、玩家双手、小屋、海湾、道具、动画及游戏脚本均为本项目制作。鲸汐依据用户提供的原画与补充表情参考建模。
+小蓝来自木子恶魔 MZEM 制作的「蓝色小肥鱼 Deepseek 鲸鱼娘」VRM，来源为模之屋。游戏只从玩家自己的本机文件导入原件。未将 VRM 打进游戏或压缩包。备份版封面只显示鲸汐。请遵守原作者的使用约定。
+作品灵感来自 https://github.com/zwxy135/fatfish-rainhouse 的海边陪伴与日常互动设计。
+引擎为 Godot 4.8，许可与组件列表见 Godot.txt。XR 使用 OpenXR 与设备运行时。字体为 Noto Sans SC，见 NotoSC-OFL.txt。
+普通话识别采用 Vosk API 与 vosk-model-small-cn-0.22。模型 https://alphacephei.com/vosk/models ，实现 https://github.com/alphacep/vosk-api
+PICO 的 Java 桥接依赖 JNA。Windows 语音运行库包含 MinGW 运行时。拼音词表利用 pypinyin 生成。许可文本见本目录。
+海浪、雨声和互动音效使用为本项目生成的环境声与拟音，未引入第三方音乐。
+角色的 18 条鲸语叫声剪自由项目所有者提供的短视频，两位角色共用。已获项目所有者确认可用于本作及其 VRChat 世界。未附原始影音。
